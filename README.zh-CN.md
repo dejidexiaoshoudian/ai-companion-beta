@@ -1,6 +1,6 @@
 # AI Companion Beta
 
-**语言：** [English](README.md) · **简体中文**
+[English](README.md) 
 
 <p align="center">
   <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.zip">
