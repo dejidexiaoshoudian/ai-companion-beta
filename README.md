@@ -13,6 +13,8 @@
 > Tiếng Việt：Nếu bạn không hiểu ngôn ngữ bên dưới, hãy dùng trình dịch của trình duyệt.
 > Türkçe：Aşağıdaki dili anlamıyorsanız lütfen tarayıcınızın çeviri özelliğini kullanın.
 
+[![Download](https://img.shields.io/github/v/release/dejidexiaoshoudian/ai-companion-beta?style=for-the-badge&label=Download%20for%20macOS&color=2ea44f&logo=apple&logoColor=white)](https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.zip)
+
 
 A local-first AI roleplay companion for macOS. Everything — the model, your characters, your chats — stays on your own machine. No account, no cloud, no API keys.
 
