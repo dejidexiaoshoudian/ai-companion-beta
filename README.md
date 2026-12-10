@@ -20,7 +20,7 @@ A local-first AI roleplay companion for macOS. Everything — the model, your ch
 
 ## Download
 
-**[Download the latest beta](https://github.com/dejidexiaoshoudian/ai-companion-beta-v0.1.0/releases/latest)**
+**[Download the latest beta](https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest)**
 
 Unzip the archive, then drag `AI Companion Beta.app` into your Applications folder.
 
