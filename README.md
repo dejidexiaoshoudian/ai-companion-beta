@@ -1,5 +1,6 @@
 # AI Companion Beta
-> 中文：如果您看不懂下面的语言，请使用您的浏览器翻译。
+[简体中文](README.zh-CN.md)
+
 > 日本語：下の言語が読めない場合は、ブラウザの翻訳機能をご利用ください。
 > 한국어：아래 언어를 읽을 수 없다면 브라우저의 번역 기능을 사용해 주세요.
 > Español：Si no entiendes el idioma de abajo, utiliza el traductor de tu navegador.
