@@ -1,0 +1,54 @@
+name: AICompanionLite
+options:
+  bundleIdPrefix: com.yueheng
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+
+settings:
+  base:
+    MARKETING_VERSION: "0.3.0"
+    CURRENT_PROJECT_VERSION: "3"
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: "KLC22LNQZ8"
+    CODE_SIGN_STYLE: Automatic
+
+# 本地版：只保留「本地大模型对话」和「隐藏智能体」。
+# 语音、林溪（特殊智能体）、增强/感官智能体、群聊、iPhone 局域网网关全部已移除。
+targets:
+  AICompanionLite:
+    type: application
+    platform: macOS
+    settings:
+      base:
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_APP_SANDBOX: "NO"
+        PRODUCT_BUNDLE_IDENTIFIER: com.yueheng.AICompanionLite
+    sources:
+      - path: Sources
+        excludes:
+          - "*.plist"
+          - "ScreenshotSupport.swift"
+          - "*.bak_*"
+      - path: MacResources/icon.icns
+        buildPhase: resources
+    resources:
+      - path: Sources/Assets
+    info:
+      path: Sources/Info-macOS.plist
+      properties:
+        CFBundleDisplayName: AI Companion 本地版
+        CFBundleShortVersionString: "0.3.0"
+        CFBundleVersion: "3"
+        CFBundleIconFile: icon
+        CFBundleDevelopmentRegion: en
+        LSMinimumSystemVersion: "26.0"
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+
+schemes:
+  AICompanionLite:
+    build:
+      targets:
+        AICompanionLite: all
