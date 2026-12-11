@@ -4,9 +4,10 @@
 
 <p align="center">
   <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.dmg">
-    <img src="https://img.shields.io/github/v/release/dejidexiaoshoudian/ai-companion-beta?style=for-the-badge&label=Download%20for%20Apple%20Silicon&color=2ea44f&logo=apple&logoColor=white" width="460" alt="Download for Apple Silicon">
+    <img src="assets/download-macos-26-arm64.png" width="300" alt="Download for macOS">
   </a>
 </p>
+
 
 
 
