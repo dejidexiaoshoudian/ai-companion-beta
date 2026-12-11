@@ -20,21 +20,25 @@ A local-first AI roleplay companion for macOS. Everything — the model, your ch
 
 **[Download the latest beta](https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest)**
 
-Unzip the archive, then drag `AI Companion Beta.app` into your Applications folder.
+Open the `.dmg` and drag `AI Companion Beta.app` into your Applications folder.
 
-macOS blocks ad-hoc signed apps on first launch. Right-click the app, choose **Open**, and confirm. This only needs to be done once.
+The app is signed with a development certificate, so macOS checks it once on first launch. Right-click the app, choose **Open**, and confirm.
 
 ## Requirements
 
 - macOS 26 or later
 - Apple Silicon (M-series). Intel Macs are not supported
-- About 5 GB of free disk space
+- About 1.5 GB of free disk space
 
-## Model weights
+## Model
 
-The 4 GB model is not bundled with this repository. Download **Qwen2.5-7B-Instruct-4bit** (MLX format) and place the folder here:~/AICompanion All/Models/Qwen2.5-7B-Instruct-4bit
+The app ships with **Qwen2.5-1.5B-Instruct-4bit** (MLX) inside the bundle. No download, no setup — install and launch.
 
-The app looks for `model.safetensors` inside that folder.
+If you want stronger character consistency, the larger 7B model is supported. Download **Qwen2.5-7B-Instruct-4bit** (MLX format) and place the folder at:
+
+`~/AICompanion All/Models/Qwen2.5-7B-Instruct-4bit`
+
+Lookup order: a custom path, then a 1.5B in your user folder, then the 7B, then the bundled 1.5B. Each folder must contain `model.safetensors`.
 
 ## Features
 
@@ -48,7 +52,7 @@ The app looks for `model.safetensors` inside that folder.
 1. Clone this repository
 2. Open `AICompanionLite.xcodeproj` in Xcode
 3. Select the `AICompanionLite` scheme and press Run
-4. Source code only. No model weights included — grab the release above if you want a working app.
+4. Source code only. Model weights are added to the bundle at packaging time — grab the release above for a working app.
 
 
 The Python runtime needed for local inference is embedded in the app bundle.
