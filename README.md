@@ -2,7 +2,12 @@
 [简体中文](README.zh-CN.md)
 
 
-https://github.com/dejidexiaoshoudian/ai-companion-beta/releases
+<p align="center">
+  <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.zip">
+    <img src="https://img.shields.io/github/v/release/dejidexiaoshoudian/ai-companion-beta?style=for-the-badge&label=Download%20for%20macOS&color=2ea44f&logo=apple&logoColor=white" width="420" alt="Download for macOS">
+  </a>
+</p>
+
 
 
 
