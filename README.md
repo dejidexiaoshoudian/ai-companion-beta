@@ -1,18 +1,6 @@
 # AI Companion Beta
 [简体中文](README.zh-CN.md)
 
-> 日本語：下の言語が読めない場合は、ブラウザの翻訳機能をご利用ください。
-> 한국어：아래 언어를 읽을 수 없다면 브라우저의 번역 기능을 사용해 주세요.
-> Español：Si no entiendes el idioma de abajo, utiliza el traductor de tu navegador.
-> Français：Si vous ne comprenez pas la langue ci-dessous, utilisez le traducteur de votre navigateur.
-> Deutsch：Wenn Sie die unten stehende Sprache nicht verstehen, verwenden Sie bitte den Übersetzer Ihres Browsers.
-> Русский：Если вы не понимаете язык ниже, воспользуйтесь переводчиком в браузере.
-> Português：Se você não entende o idioma abaixo, use o tradutor do seu navegador.
-> Italiano：Se non capisci la lingua qui sotto, usa il traduttore del tuo browser.
-> हिन्दी：अगर आप नीचे दी गई भाषा नहीं समझते हैं, तो कृपया अपने ब्राउज़र के अनुवादक का उपयोग करें।
-> ไทย：หากคุณไม่เข้าใจภาษาด้านล่าง โปรดใช้ตัวแปลภาษาของเบราว์เซอร์
-> Tiếng Việt：Nếu bạn không hiểu ngôn ngữ bên dưới, hãy dùng trình dịch của trình duyệt.
-> Türkçe：Aşağıdaki dili anlamıyorsanız lütfen tarayıcınızın çeviri özelliğini kullanın.
 
 <p align="center">
   <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.zip">
