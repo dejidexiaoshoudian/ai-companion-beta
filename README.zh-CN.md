@@ -3,10 +3,11 @@
 [English](README.md) 
 
 <p align="center">
-  <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.zip">
-    <img src="https://img.shields.io/github/v/release/dejidexiaoshoudian/ai-companion-beta?style=for-the-badge&label=Download%20for%20macOS&color=2ea44f&logo=apple&logoColor=white" width="420" alt="Download for macOS">
+  <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.dmg">
+    <img src="assets/download-macos-26-arm64.png" width="300" alt="Download for macOS">
   </a>
 </p>
+
 
 面向 macOS 的本地优先 AI 角色扮演伴侣。模型、角色、聊天记录全部留在你自己的机器上。无需账号、无需云端、无需 API Key。
 
