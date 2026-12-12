@@ -28,9 +28,8 @@ macOS 会拦截 ad-hoc 签名的应用。首次打开请右键点一下 App，�
 
 ## 模型权重
 
-4 GB 的模型不包含在本仓库中。下载 **Qwen2.5-7B-Instruct-4bit**（MLX 格式），把文件夹放到这里：~/AICompanion All/Models/Qwen2.5-7B-Instruct-4bit
+4 GB 的模型包含在本仓库中。下载 **Qwen2.5-7B-Instruct-4bit**（MLX 格式），对之前因未提前配置模型运行环境而导致的无法进入，作者在此深表歉意。
 
-应用会在该目录下查找 `model.safetensors`。
 
 ## 功能
 
