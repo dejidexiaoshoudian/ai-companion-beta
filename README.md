@@ -42,6 +42,7 @@ If you want stronger character consistency, the larger 7B model is supported. Do
 `~/AICompanion All/Models/Qwen2.5-7B-Instruct-4bit`
 
 Lookup order: a custom path, then a 1.5B in your user folder, then the 7B, then the bundled 1.5B. Each folder must contain `model.safetensors`.
+The author apologizes for the inability to enter due to not configuring the model operating environment in advance.
 
 ## Features
 
