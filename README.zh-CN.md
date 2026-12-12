@@ -3,7 +3,7 @@
 [English](README.md) 
 
 <p align="center">
-  <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.dmg">
+  <a href="https://github.com/dejidexiaoshoudian/ai-companion-beta/releases/latest/download/AI.Companion.Beta.macos.apple-silicon.dmg">
     <img src="assets/download-macos-26-arm64.png" width="300" alt="Download for macOS">
   </a>
 </p>
